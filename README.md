@@ -25,3 +25,10 @@ testing effort using AI.
 ## Development
 
 Project development is in progress.
+
+## Project Goals
+
+- Analyse source code changes.
+- Identify affected components.
+- Detect potential breaking changes.
+- Recommend regression tests.
