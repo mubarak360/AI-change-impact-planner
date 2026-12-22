@@ -32,3 +32,13 @@ Project development is in progress.
 - Identify affected components.
 - Detect potential breaking changes.
 - Recommend regression tests.
+
+## How It Works
+
+1. Uses Git to identify code changes.
+2. Analyzes Java source code to identify classes,
+   methods, parameters, and return types.
+3. Identifies relationships and dependencies
+   between different components.
+4. Evaluates potential risks caused by changes.
+5. Recommends relevant regression tests.
