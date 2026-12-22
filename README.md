@@ -15,3 +15,9 @@ Currently under development.
 - React
 - Python
 - AI / LLM
+
+## Vision
+
+To help developers understand the impact
+of code changes and reduce regression
+testing effort using AI.
