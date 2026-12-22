@@ -21,3 +21,14 @@ Currently under development.
 To help developers understand the impact
 of code changes and reduce regression
 testing effort using AI.
+
+## Development
+
+Project development is in progress.
+
+## Project Goals
+
+- Analyse source code changes.
+- Identify affected components.
+- Detect potential breaking changes.
+- Recommend regression tests.
