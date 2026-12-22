@@ -21,3 +21,7 @@ Currently under development.
 To help developers understand the impact
 of code changes and reduce regression
 testing effort using AI.
+
+## Development
+
+Project development is in progress.
